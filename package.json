@@ -1,0 +1,23 @@
+{
+  "name": "obsidian2notion",
+  "version": "1.0.0",
+  "description": "One-shot Obsidian vault to nested Notion pages importer.",
+  "main": "obsidian2notion.js",
+  "keywords": [
+    "notion",
+    "obsidian",
+    "markdown",
+    "sync"
+  ],
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "start": "node obsidian2notion.js",
+    "sync": "node obsidian2notion.js"
+  },
+  "dependencies": {
+    "@notionhq/client": "^2.2.14",
+    "@tryfabric/martian": "^1.2.4",
+    "dotenv": "^16.4.5"
+  }
+}
